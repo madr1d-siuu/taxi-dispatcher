@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Таксопарк — рабочее место диспетчера</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon" aria-hidden="true">▦</div><div>Таксопарк<small>Рабочее место диспетчера</small></div></div>
+    <nav aria-label="Разделы">
+      <button type="button" class="selected" data-view="trips"><span aria-hidden="true">☷</span> Заказы</button>
+      <button type="button" data-view="drivers"><span aria-hidden="true">◉</span> Водители</button>
+      <button type="button" data-view="tariffs"><span aria-hidden="true">◇</span> Тарифы</button>
+    </nav>
+    <div class="profile"><div class="avatar" aria-hidden="true">Д</div><div>Диспетчер<small>Локальная рабочая база</small></div></div>
+  </aside>
+  <main>
+    <header class="page-header"><div><h1 id="page-title">Заказы</h1><p id="page-summary">Приём заявок и контроль поездок</p></div><button id="new-trip" class="primary" type="button"><span aria-hidden="true">+</span> Новый заказ</button></header>
+    <div id="notice" role="status" hidden></div>
+    <div id="view"></div>
+  </main>
+  <dialog id="dialog" aria-labelledby="modal-title">
+    <header class="modal-header"><h2 id="modal-title"></h2><button class="close" type="button" aria-label="Закрыть">×</button></header>
+    <div id="modal-body"></div>
+  </dialog>
+</body>
+</html>
